@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSR Blog - CSR vs SSR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Client-Side vs Server-Side Rendering</h1>
+    </header>
+
+    <main class="container">
+
+        <article>
+            <h2>Client-Side Rendering vs Server-Side Rendering: What’s the Difference?</h2>
+            <p>Client-side rendering (CSR) and server-side rendering (SSR) are two different ways of building modern websites. They control how content is delivered and displayed in the browser. Understanding the difference between them helps developers choose the right approach depending on performance, user experience, and search engine optimization.</p>
+        </article>
+
+        <article>
+            <h2>What is Server-Side Rendering (SSR)?</h2>
+            <p>Server-side rendering means that the content of the webpage is created on the server before it is sent to the browser. When a user visits the page, they immediately see the content because it is already included in the HTML. This approach is fast for first-time visitors and works even if JavaScript is disabled.</p>
+        </article>
+
+        <article>
+            <h2>What is Client-Side Rendering (CSR)?</h2>
+            <p>Client-side rendering means that the browser builds the page using JavaScript after the page loads. The HTML file itself contains very little content at first. JavaScript then runs and dynamically inserts the content into the page. This approach is common in modern web applications because it allows interactive and dynamic user experiences.</p>
+        </article>
+
+        <article>
+            <h2>Key Differences</h2>
+            <p>The main difference between CSR and SSR is when the content becomes visible to the user. In SSR, content is visible immediately after loading. In CSR, users may see a blank page until JavaScript finishes running. SSR is generally better for SEO, while CSR is better for highly interactive applications.</p>
+        </article>
+
+        <article>
+            <h2>Performance and User Experience</h2>
+            <p>SSR usually has faster time to first content because the HTML is already prepared. CSR may feel slower at the beginning but can be faster during interaction after the page loads. If JavaScript fails, SSR pages still work, but CSR pages may not display content at all.</p>
+        </article>
+
+        <article>
+            <h2>Why Both Are Important</h2>
+            <p>Both CSR and SSR are important in modern web development. SSR is useful for blogs, news sites, and marketing pages where fast loading and SEO matter. CSR is useful for dashboards, apps, and platforms where users interact with data in real time. Many modern solutions combine both approaches.</p>
+        </article>
+
+    </main>
+
+</body>
+</html>
